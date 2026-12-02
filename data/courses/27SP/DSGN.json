@@ -3,7 +3,7 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "DSGN",
- "retrieved": "2026-11-24",
+ "retrieved": "2026-12-02",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
@@ -26,7 +26,7 @@
    ],
    "start": "12:00",
    "end": "13:50",
-   "room": "Humanities Building 222"
+   "room": "Humanities Building 223"
   },
   {
    "section": "DSGN.220-02",
@@ -37,7 +37,7 @@
    ],
    "start": "12:00",
    "end": "13:50",
-   "room": "Humanities Building 222"
+   "room": "Humanities Building 223"
   },
   {
    "section": "DSGN.279-01",
@@ -47,7 +47,7 @@
    ],
    "start": "14:00",
    "end": "17:50",
-   "room": "Humanities Building 223"
+   "room": "Humanities Building 222"
   },
   {
    "section": "DSGN.300-01",
@@ -69,7 +69,7 @@
    ],
    "start": "10:00",
    "end": "11:50",
-   "room": ""
+   "room": "Humanities Building 222"
   },
   {
    "section": "DSGN.310-02",
@@ -80,7 +80,7 @@
    ],
    "start": "12:00",
    "end": "13:50",
-   "room": ""
+   "room": "Humanities Building 222"
   },
   {
    "section": "DSGN.320-01",
@@ -111,7 +111,7 @@
    ],
    "start": "12:00",
    "end": "13:50",
-   "room": "Humanities Building 223"
+   "room": "Humanities Building 216"
   },
   {
    "section": "DSGN.450-02",
@@ -122,7 +122,7 @@
    ],
    "start": "10:00",
    "end": "11:50",
-   "room": "Humanities Building 223"
+   "room": "Humanities Building 216"
   },
   {
    "section": "DSGN.479-01",
@@ -142,7 +142,7 @@
    ],
    "start": "17:00",
    "end": "20:50",
-   "room": "Humanities Building 222"
+   "room": "Humanities Building 216"
   },
   {
    "section": "DSGN.479-03",

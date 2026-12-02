@@ -3,7 +3,7 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "BIO",
- "retrieved": "2026-11-24",
+ "retrieved": "2026-12-02",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
@@ -322,17 +322,6 @@
    "room": ""
   },
   {
-   "section": "BIO.216-02",
-   "title": "Human Anat & Phys II",
-   "days": [
-    "monday",
-    "thursday"
-   ],
-   "start": "15:30",
-   "end": "16:50",
-   "room": ""
-  },
-  {
    "section": "BIO.216L-51",
    "title": "Human Anat & Phys II Lab",
    "days": [
@@ -350,16 +339,6 @@
    ],
    "start": "08:00",
    "end": "10:50",
-   "room": "Marine & Natural Sciences Bldg 207"
-  },
-  {
-   "section": "BIO.216L-53",
-   "title": "Human Anat & Phys II Lab",
-   "days": [
-    "monday"
-   ],
-   "start": "11:00",
-   "end": "13:50",
    "room": "Marine & Natural Sciences Bldg 207"
   },
   {

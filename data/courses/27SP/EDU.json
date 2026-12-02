@@ -3,7 +3,7 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "EDU",
- "retrieved": "2026-11-24",
+ "retrieved": "2026-12-02",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
@@ -97,8 +97,7 @@
    "section": "EDU.312-01",
    "title": "Intro to Educational Research",
    "days": [
-    "tuesday",
-    "thursday"
+    "tuesday"
    ],
    "start": "15:30",
    "end": "16:50",
