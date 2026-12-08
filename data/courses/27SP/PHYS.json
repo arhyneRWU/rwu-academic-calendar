@@ -3,11 +3,11 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "PHYS",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-08",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
-   "section": "PHYS.105-02",
+   "section": "PHYS.105.02",
    "title": "Physics for Building Science",
    "days": [
     "monday",
@@ -19,7 +19,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.105-02",
+   "section": "PHYS.105.02",
    "title": "Physics for Building Science",
    "days": [
     "monday",
@@ -31,7 +31,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.109-01",
+   "section": "PHYS.109.01",
    "title": "Physics I (algebra) & Lab",
    "days": [
     "tuesday",
@@ -42,7 +42,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.109-01",
+   "section": "PHYS.109.01",
    "title": "Physics I (algebra) & Lab",
    "days": [
     "tuesday",
@@ -53,7 +53,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.109-02",
+   "section": "PHYS.109.02",
    "title": "Physics I (algebra) & Lab",
    "days": [
     "monday"
@@ -63,7 +63,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.109-02",
+   "section": "PHYS.109.02",
    "title": "Physics I (algebra) & Lab",
    "days": [
     "thursday"
@@ -73,7 +73,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.109-03",
+   "section": "PHYS.109.03",
    "title": "Physics I (algebra) & Lab",
    "days": [
     "tuesday",
@@ -84,7 +84,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.109-03",
+   "section": "PHYS.109.03",
    "title": "Physics I (algebra) & Lab",
    "days": [
     "tuesday",
@@ -95,7 +95,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.110-01",
+   "section": "PHYS.110.01",
    "title": "Physics II (algebra) & Lab",
    "days": [
     "monday",
@@ -106,7 +106,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.110-01",
+   "section": "PHYS.110.01",
    "title": "Physics II (algebra) & Lab",
    "days": [
     "monday",
@@ -117,7 +117,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.110-02",
+   "section": "PHYS.110.02",
    "title": "Physics II (algebra) & Lab",
    "days": [
     "monday",
@@ -128,7 +128,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.110-02",
+   "section": "PHYS.110.02",
    "title": "Physics II (algebra) & Lab",
    "days": [
     "tuesday"
@@ -138,7 +138,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.201-01",
+   "section": "PHYS.201.01",
    "title": "Physics I (calculus) & Lab",
    "days": [
     "tuesday",
@@ -149,7 +149,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.201-01",
+   "section": "PHYS.201.01",
    "title": "Physics I (calculus) & Lab",
    "days": [
     "tuesday",
@@ -160,7 +160,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.201-02",
+   "section": "PHYS.201.02",
    "title": "Physics I (calculus) & Lab",
    "days": [
     "monday",
@@ -171,7 +171,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.201-02",
+   "section": "PHYS.201.02",
    "title": "Physics I (calculus) & Lab",
    "days": [
     "monday",
@@ -182,7 +182,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.201-03",
+   "section": "PHYS.201.03",
    "title": "Physics I (calculus) & Lab",
    "days": [
     "monday",
@@ -194,7 +194,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.201-03",
+   "section": "PHYS.201.03",
    "title": "Physics I (calculus) & Lab",
    "days": [
     "monday",
@@ -206,7 +206,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.202-01",
+   "section": "PHYS.202.01",
    "title": "Physics II (calculus) and Lab",
    "days": [
     "tuesday",
@@ -217,7 +217,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.202-01",
+   "section": "PHYS.202.01",
    "title": "Physics II (calculus) and Lab",
    "days": [
     "tuesday",
@@ -228,7 +228,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.202-02",
+   "section": "PHYS.202.02",
    "title": "Physics II (calculus) and Lab",
    "days": [
     "monday",
@@ -240,7 +240,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.202-02",
+   "section": "PHYS.202.02",
    "title": "Physics II (calculus) and Lab",
    "days": [
     "monday",
@@ -252,7 +252,7 @@
    "room": "School of Engineering 121"
   },
   {
-   "section": "PHYS.240-01",
+   "section": "PHYS.240.01",
    "title": "Introductory Astronomy",
    "days": [
     "monday",
@@ -264,7 +264,7 @@
    "room": "School of Engineering 119"
   },
   {
-   "section": "PHYS.240-01",
+   "section": "PHYS.240.01",
    "title": "Introductory Astronomy",
    "days": [
     "tuesday"

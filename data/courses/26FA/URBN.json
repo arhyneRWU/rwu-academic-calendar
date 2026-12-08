@@ -3,11 +3,11 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "26/FA",
  "subject": "URBN",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-08",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
-   "section": "URBN.100-01",
+   "section": "URBN.100.01",
    "title": "Introduction to Urban Studies",
    "days": [
     "monday",

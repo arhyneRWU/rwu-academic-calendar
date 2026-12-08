@@ -3,11 +3,11 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "BIO",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-08",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
-   "section": "BIO.104-01",
+   "section": "BIO.104.01",
    "title": "Intro to Evolution & Eco & Lab",
    "days": [
     "monday",
@@ -19,7 +19,7 @@
    "room": ""
   },
   {
-   "section": "BIO.104-02",
+   "section": "BIO.104.02",
    "title": "Intro to Evolution & Eco & Lab",
    "days": [
     "monday",
@@ -31,7 +31,7 @@
    "room": ""
   },
   {
-   "section": "BIO.104-03",
+   "section": "BIO.104.03",
    "title": "Intro to Evolution & Eco & Lab",
    "days": [
     "monday",
@@ -43,7 +43,7 @@
    "room": ""
   },
   {
-   "section": "BIO.104-04",
+   "section": "BIO.104.04",
    "title": "Intro to Evolution & Eco & Lab",
    "days": [
     "monday",
@@ -55,7 +55,7 @@
    "room": ""
   },
   {
-   "section": "BIO.104-05",
+   "section": "BIO.104.05",
    "title": "Intro to Evolution & Eco & Lab",
    "days": [
     "monday",
@@ -67,7 +67,7 @@
    "room": ""
   },
   {
-   "section": "BIO.104-06",
+   "section": "BIO.104.06",
    "title": "Intro to Evolution & Eco & Lab",
    "days": [
     "monday",
@@ -79,7 +79,7 @@
    "room": ""
   },
   {
-   "section": "BIO.104L-51",
+   "section": "BIO.104L.51",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "wednesday"
@@ -89,7 +89,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-52",
+   "section": "BIO.104L.52",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "thursday"
@@ -99,7 +99,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-53",
+   "section": "BIO.104L.53",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "monday"
@@ -109,7 +109,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-54",
+   "section": "BIO.104L.54",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "wednesday"
@@ -119,7 +119,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-55",
+   "section": "BIO.104L.55",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "tuesday"
@@ -129,7 +129,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-56",
+   "section": "BIO.104L.56",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "tuesday"
@@ -139,7 +139,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-61",
+   "section": "BIO.104L.61",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "monday"
@@ -149,7 +149,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-62",
+   "section": "BIO.104L.62",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "thursday"
@@ -159,7 +159,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-63",
+   "section": "BIO.104L.63",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "thursday"
@@ -169,7 +169,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-64",
+   "section": "BIO.104L.64",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "monday"
@@ -179,7 +179,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-65",
+   "section": "BIO.104L.65",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "wednesday"
@@ -189,7 +189,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.104L-66",
+   "section": "BIO.104L.66",
    "title": "Intro to Evolution&Ecology La",
    "days": [
     "thursday"
@@ -199,7 +199,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.200-01",
+   "section": "BIO.200.01",
    "title": "Genetics",
    "days": [
     "monday",
@@ -211,7 +211,7 @@
    "room": ""
   },
   {
-   "section": "BIO.200-02",
+   "section": "BIO.200.02",
    "title": "Genetics",
    "days": [
     "monday",
@@ -223,7 +223,7 @@
    "room": ""
   },
   {
-   "section": "BIO.200-03",
+   "section": "BIO.200.03",
    "title": "Genetics",
    "days": [
     "monday",
@@ -235,7 +235,7 @@
    "room": ""
   },
   {
-   "section": "BIO.200L-51",
+   "section": "BIO.200L.51",
    "title": "Genetics Lab",
    "days": [
     "tuesday"
@@ -245,7 +245,7 @@
    "room": "Marine & Natural Sciences Bldg 207"
   },
   {
-   "section": "BIO.200L-52",
+   "section": "BIO.200L.52",
    "title": "Genetics Lab",
    "days": [
     "tuesday"
@@ -255,7 +255,7 @@
    "room": "Marine & Natural Sciences Bldg 207"
   },
   {
-   "section": "BIO.200L-53",
+   "section": "BIO.200L.53",
    "title": "Genetics Lab",
    "days": [
     "tuesday"
@@ -265,7 +265,7 @@
    "room": "Marine & Natural Sciences Bldg 207"
   },
   {
-   "section": "BIO.200L-54",
+   "section": "BIO.200L.54",
    "title": "Genetics Lab",
    "days": [
     "wednesday"
@@ -275,7 +275,7 @@
    "room": "Marine & Natural Sciences Bldg 207"
   },
   {
-   "section": "BIO.204-01",
+   "section": "BIO.204.01",
    "title": "Intro to Marine Biology",
    "days": [
     "monday",
@@ -287,7 +287,7 @@
    "room": ""
   },
   {
-   "section": "BIO.204-02",
+   "section": "BIO.204.02",
    "title": "Intro to Marine Biology",
    "days": [
     "monday",
@@ -299,7 +299,7 @@
    "room": ""
   },
   {
-   "section": "BIO.212-01",
+   "section": "BIO.212.01",
    "title": "Nutrition Science",
    "days": [
     "monday",
@@ -311,7 +311,7 @@
    "room": ""
   },
   {
-   "section": "BIO.216-01",
+   "section": "BIO.216.01",
    "title": "Human Anat & Phys II",
    "days": [
     "tuesday",
@@ -322,7 +322,7 @@
    "room": ""
   },
   {
-   "section": "BIO.216L-51",
+   "section": "BIO.216L.51",
    "title": "Human Anat & Phys II Lab",
    "days": [
     "tuesday"
@@ -332,7 +332,7 @@
    "room": "Marine & Natural Sciences Bldg 207"
   },
   {
-   "section": "BIO.216L-52",
+   "section": "BIO.216L.52",
    "title": "Human Anat & Phys II Lab",
    "days": [
     "thursday"
@@ -342,7 +342,7 @@
    "room": "Marine & Natural Sciences Bldg 207"
   },
   {
-   "section": "BIO.230-01",
+   "section": "BIO.230.01",
    "title": "Microbiology and Lab",
    "days": [
     "tuesday",
@@ -353,7 +353,7 @@
    "room": ""
   },
   {
-   "section": "BIO.230L-51",
+   "section": "BIO.230L.51",
    "title": "Microbiology Lab",
    "days": [
     "thursday"
@@ -363,7 +363,7 @@
    "room": "Marine & Natural Sciences Bldg 207"
   },
   {
-   "section": "BIO.231-01",
+   "section": "BIO.231.01",
    "title": "Bioethics:Life Health & Envr",
    "days": [
     "tuesday",
@@ -374,7 +374,7 @@
    "room": ""
   },
   {
-   "section": "BIO.235-01",
+   "section": "BIO.235.01",
    "title": "Biological Illustration",
    "days": [
     "monday",
@@ -385,7 +385,7 @@
    "room": ""
   },
   {
-   "section": "BIO.240-01",
+   "section": "BIO.240.01",
    "title": "Concepts of Ecology",
    "days": [
     "tuesday",
@@ -396,7 +396,7 @@
    "room": ""
   },
   {
-   "section": "BIO.308-01",
+   "section": "BIO.308.01",
    "title": "Introducation to Histology",
    "days": [
     "thursday"
@@ -406,7 +406,7 @@
    "room": "Marine & Natural Sciences Bldg 107"
   },
   {
-   "section": "BIO.312-01",
+   "section": "BIO.312.01",
    "title": "Conservation Biology",
    "days": [
     "monday",
@@ -418,7 +418,7 @@
    "room": ""
   },
   {
-   "section": "BIO.315-01",
+   "section": "BIO.315.01",
    "title": "Animal Physiology",
    "days": [
     "monday",
@@ -430,7 +430,7 @@
    "room": ""
   },
   {
-   "section": "BIO.315L-51",
+   "section": "BIO.315L.51",
    "title": "Animal Physiology Lab",
    "days": [
     "thursday"
@@ -440,7 +440,7 @@
    "room": ""
   },
   {
-   "section": "BIO.333-01",
+   "section": "BIO.333.01",
    "title": "Biochemistry for Life Science",
    "days": [
     "monday",
@@ -452,7 +452,7 @@
    "room": ""
   },
   {
-   "section": "BIO.335-01",
+   "section": "BIO.335.01",
    "title": "Invertebrate Zoology",
    "days": [
     "tuesday",
@@ -463,7 +463,7 @@
    "room": ""
   },
   {
-   "section": "BIO.335L-51",
+   "section": "BIO.335L.51",
    "title": "Invertebrate Zoo Lab",
    "days": [
     "monday"
@@ -473,7 +473,7 @@
    "room": "Marine & Natural Sciences Bldg 107"
   },
   {
-   "section": "BIO.335L-52",
+   "section": "BIO.335L.52",
    "title": "Invertebrate Zoo Lab",
    "days": [
     "monday"
@@ -483,7 +483,7 @@
    "room": "Marine & Natural Sciences Bldg 107"
   },
   {
-   "section": "BIO.340-01",
+   "section": "BIO.340.01",
    "title": "Biotechnology",
    "days": [
     "tuesday",
@@ -494,7 +494,7 @@
    "room": ""
   },
   {
-   "section": "BIO.340L-51",
+   "section": "BIO.340L.51",
    "title": "Biotechnology Lab",
    "days": [
     "thursday"
@@ -504,7 +504,7 @@
    "room": ""
   },
   {
-   "section": "BIO.350-01",
+   "section": "BIO.350.01",
    "title": "Marine Mammalogy",
    "days": [
     "monday",
@@ -516,7 +516,7 @@
    "room": ""
   },
   {
-   "section": "BIO.356-01",
+   "section": "BIO.356.01",
    "title": "Biology of Plankton",
    "days": [
     "monday",
@@ -528,7 +528,7 @@
    "room": ""
   },
   {
-   "section": "BIO.356L-51",
+   "section": "BIO.356L.51",
    "title": "Biology of Plankton Lab",
    "days": [
     "tuesday"
@@ -538,7 +538,7 @@
    "room": "Marine & Natural Sciences Bldg 107"
   },
   {
-   "section": "BIO.363-01",
+   "section": "BIO.363.01",
    "title": "Immunology",
    "days": [
     "tuesday",
@@ -549,7 +549,7 @@
    "room": ""
   },
   {
-   "section": "BIO.370-01",
+   "section": "BIO.370.01",
    "title": "Virology",
    "days": [
     "monday",
@@ -561,7 +561,7 @@
    "room": ""
   },
   {
-   "section": "BIO.370L-51",
+   "section": "BIO.370L.51",
    "title": "Virology Lab",
    "days": [
     "tuesday"
@@ -571,7 +571,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.370L-52",
+   "section": "BIO.370L.52",
    "title": "Virology Lab",
    "days": [
     "tuesday"
@@ -581,7 +581,7 @@
    "room": "Marine & Natural Sciences Bldg 103"
   },
   {
-   "section": "BIO.376-01",
+   "section": "BIO.376.01",
    "title": "Urban Ecosystems",
    "days": [
     "monday",
@@ -592,7 +592,7 @@
    "room": ""
   },
   {
-   "section": "BIO.379-01",
+   "section": "BIO.379.01",
    "title": "SpTp:Shark Bio & Conservation",
    "days": [
     "monday",
@@ -604,7 +604,7 @@
    "room": ""
   },
   {
-   "section": "BIO.479-02",
+   "section": "BIO.479.02",
    "title": "SpTp:Kelp Forrest Eco",
    "days": [
     "monday",

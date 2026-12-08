@@ -3,11 +3,11 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "CHEM",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-08",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
-   "section": "CHEM.185-01",
+   "section": "CHEM.185.01",
    "title": "College Chemistry II and Lab",
    "days": [
     "monday",
@@ -19,7 +19,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.185-02",
+   "section": "CHEM.185.02",
    "title": "College Chemistry II and Lab",
    "days": [
     "monday",
@@ -31,7 +31,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.185L-53",
+   "section": "CHEM.185L.53",
    "title": "College Chemistry II Lab",
    "days": [
     "tuesday"
@@ -41,7 +41,7 @@
    "room": "Marine & Natural Sciences Bldg 205"
   },
   {
-   "section": "CHEM.185L-54",
+   "section": "CHEM.185L.54",
    "title": "College Chemistry II Lab",
    "days": [
     "tuesday"
@@ -51,17 +51,7 @@
    "room": "Marine & Natural Sciences Bldg 205"
   },
   {
-   "section": "CHEM.185L-55",
-   "title": "College Chemistry II Lab",
-   "days": [
-    "tuesday"
-   ],
-   "start": "18:00",
-   "end": "21:00",
-   "room": "Marine & Natural Sciences Bldg 205"
-  },
-  {
-   "section": "CHEM.185L-56",
+   "section": "CHEM.185L.56",
    "title": "College Chemistry II Lab",
    "days": [
     "wednesday"
@@ -71,7 +61,7 @@
    "room": "Marine & Natural Sciences Bldg 205"
   },
   {
-   "section": "CHEM.192-01",
+   "section": "CHEM.192.01",
    "title": "Principles of Chemistry II",
    "days": [
     "monday",
@@ -83,7 +73,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.192-02",
+   "section": "CHEM.192.02",
    "title": "Principles of Chemistry II",
    "days": [
     "monday",
@@ -95,7 +85,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.192-03",
+   "section": "CHEM.192.03",
    "title": "Principles of Chemistry II",
    "days": [
     "monday",
@@ -107,7 +97,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.192-04",
+   "section": "CHEM.192.04",
    "title": "Principles of Chemistry II",
    "days": [
     "monday",
@@ -119,7 +109,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.192-05",
+   "section": "CHEM.192.05",
    "title": "Principles of Chemistry II",
    "days": [
     "tuesday",
@@ -130,7 +120,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.192L-52",
+   "section": "CHEM.192L.52",
    "title": "Prin of Chem II Lab",
    "days": [
     "monday"
@@ -140,7 +130,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.192L-53",
+   "section": "CHEM.192L.53",
    "title": "Prin of Chem II Lab",
    "days": [
     "tuesday"
@@ -150,7 +140,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.192L-54",
+   "section": "CHEM.192L.54",
    "title": "Prin of Chem II Lab",
    "days": [
     "tuesday"
@@ -160,7 +150,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.192L-55",
+   "section": "CHEM.192L.55",
    "title": "Prin of Chem II Lab",
    "days": [
     "tuesday"
@@ -170,7 +160,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.192L-56",
+   "section": "CHEM.192L.56",
    "title": "Prin of Chem II Lab",
    "days": [
     "tuesday"
@@ -180,7 +170,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.192L-57",
+   "section": "CHEM.192L.57",
    "title": "Prin of Chem II Lab",
    "days": [
     "wednesday"
@@ -190,7 +180,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.192L-58",
+   "section": "CHEM.192L.58",
    "title": "Prin of Chem II Lab",
    "days": [
     "thursday"
@@ -200,7 +190,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.192L-59",
+   "section": "CHEM.192L.59",
    "title": "Prin of Chem II Lab",
    "days": [
     "thursday"
@@ -210,7 +200,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.192L-60",
+   "section": "CHEM.192L.60",
    "title": "Prin of Chem II Lab",
    "days": [
     "thursday"
@@ -220,7 +210,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.192L-61",
+   "section": "CHEM.192L.61",
    "title": "Prin of Chem II Lab",
    "days": [
     "friday"
@@ -230,7 +220,7 @@
    "room": "Marine & Natural Sciences Bldg 203"
   },
   {
-   "section": "CHEM.202-01",
+   "section": "CHEM.202.01",
    "title": "Environ Chemistry II",
    "days": [
     "monday",
@@ -242,7 +232,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.202L-51",
+   "section": "CHEM.202L.51",
    "title": "Environ Chemistry II Lab",
    "days": [
     "tuesday"
@@ -252,7 +242,7 @@
    "room": "Marine & Natural Sciences Bldg 202"
   },
   {
-   "section": "CHEM.202L-52",
+   "section": "CHEM.202L.52",
    "title": "Environ Chemistry II Lab",
    "days": [
     "tuesday"
@@ -262,7 +252,7 @@
    "room": "Marine & Natural Sciences Bldg 202"
   },
   {
-   "section": "CHEM.302-01",
+   "section": "CHEM.302.01",
    "title": "Organic Chemistry II",
    "days": [
     "monday",
@@ -274,7 +264,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.302-02",
+   "section": "CHEM.302.02",
    "title": "Organic Chemistry II",
    "days": [
     "monday",
@@ -286,7 +276,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.302L-51",
+   "section": "CHEM.302L.51",
    "title": "Organic Chem II Lab",
    "days": [
     "thursday"
@@ -296,7 +286,7 @@
    "room": "Marine & Natural Sciences Bldg 205"
   },
   {
-   "section": "CHEM.302L-52",
+   "section": "CHEM.302L.52",
    "title": "Organic Chem II Lab",
    "days": [
     "thursday"
@@ -306,7 +296,7 @@
    "room": "Marine & Natural Sciences Bldg 205"
   },
   {
-   "section": "CHEM.312-01",
+   "section": "CHEM.312.01",
    "title": "Instr Meth of Analysis",
    "days": [
     "monday",
@@ -318,7 +308,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.312L-51",
+   "section": "CHEM.312L.51",
    "title": "Instr Meth Analy Lab",
    "days": [
     "thursday"
@@ -328,7 +318,7 @@
    "room": "Marine & Natural Sciences Bldg 202"
   },
   {
-   "section": "CHEM.312L-52",
+   "section": "CHEM.312L.52",
    "title": "Instr Meth Analy Lab",
    "days": [
     "tuesday"
@@ -338,7 +328,7 @@
    "room": "Marine & Natural Sciences Bldg 202"
   },
   {
-   "section": "CHEM.392-01",
+   "section": "CHEM.392.01",
    "title": "Quantum Chemistry",
    "days": [
     "monday",
@@ -350,7 +340,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.392L-51",
+   "section": "CHEM.392L.51",
    "title": "Quantum Chemistry Lab",
    "days": [
     "tuesday"
@@ -360,7 +350,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.421L-51",
+   "section": "CHEM.421L.51",
    "title": "Adv Chemistry Lab I",
    "days": [
     "thursday"
@@ -370,7 +360,7 @@
    "room": "Marine & Natural Sciences Bldg 202"
   },
   {
-   "section": "CHEM.423L-51",
+   "section": "CHEM.423L.51",
    "title": "Adv Biochemistry Lab",
    "days": [
     "monday"
@@ -380,7 +370,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.432-01",
+   "section": "CHEM.432.01",
    "title": "Adv Organic Chemistry",
    "days": [
     "monday",
@@ -392,7 +382,7 @@
    "room": ""
   },
   {
-   "section": "CHEM.435-01",
+   "section": "CHEM.435.01",
    "title": "Adv Biochemistry",
    "days": [
     "monday",

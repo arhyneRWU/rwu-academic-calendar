@@ -3,11 +3,11 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "EDU",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-08",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
-   "section": "EDU.200-01",
+   "section": "EDU.200.01",
    "title": "Foundations of Educ",
    "days": [
     "tuesday",
@@ -18,7 +18,7 @@
    "room": "School of Education 059"
   },
   {
-   "section": "EDU.200-02",
+   "section": "EDU.200.02",
    "title": "Foundations of Educ",
    "days": [
     "tuesday",
@@ -29,7 +29,7 @@
    "room": "School of Education 059"
   },
   {
-   "section": "EDU.202-01",
+   "section": "EDU.202.01",
    "title": "Psych Learning/Develop",
    "days": [
     "tuesday",
@@ -40,7 +40,7 @@
    "room": "School of Law 033"
   },
   {
-   "section": "EDU.202-02",
+   "section": "EDU.202.02",
    "title": "Psych Learning/Develop",
    "days": [
     "tuesday",
@@ -51,7 +51,7 @@
    "room": "School of Law 033"
   },
   {
-   "section": "EDU.302-01",
+   "section": "EDU.302.01",
    "title": "Lit in Elem School I",
    "days": [
     "monday",
@@ -62,7 +62,7 @@
    "room": "School of Education 030"
   },
   {
-   "section": "EDU.302-02",
+   "section": "EDU.302.02",
    "title": "Lit in Elem School I",
    "days": [
     "monday",
@@ -73,7 +73,7 @@
    "room": "School of Education 030"
   },
   {
-   "section": "EDU.305-01",
+   "section": "EDU.305.01",
    "title": "Class Appl of Tech Elem",
    "days": [
     "monday",
@@ -84,7 +84,7 @@
    "room": "School of Education 009"
   },
   {
-   "section": "EDU.308-01",
+   "section": "EDU.308.01",
    "title": "Technology and Education",
    "days": [
     "friday"
@@ -94,7 +94,7 @@
    "room": "School of Education 009"
   },
   {
-   "section": "EDU.312-01",
+   "section": "EDU.312.01",
    "title": "Intro to Educational Research",
    "days": [
     "tuesday"
@@ -104,7 +104,7 @@
    "room": "School of Education 030"
   },
   {
-   "section": "EDU.315-01",
+   "section": "EDU.315.01",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "monday"
@@ -114,7 +114,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-02",
+   "section": "EDU.315.02",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "monday"
@@ -124,7 +124,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-03",
+   "section": "EDU.315.03",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "monday"
@@ -134,7 +134,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-04",
+   "section": "EDU.315.04",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "monday"
@@ -144,7 +144,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-05",
+   "section": "EDU.315.05",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "monday"
@@ -154,7 +154,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-06",
+   "section": "EDU.315.06",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "monday"
@@ -164,7 +164,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-07",
+   "section": "EDU.315.07",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "tuesday"
@@ -174,7 +174,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-08",
+   "section": "EDU.315.08",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "tuesday"
@@ -184,7 +184,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-09",
+   "section": "EDU.315.09",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "tuesday"
@@ -194,7 +194,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-10",
+   "section": "EDU.315.10",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "tuesday"
@@ -204,7 +204,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-11",
+   "section": "EDU.315.11",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "tuesday"
@@ -214,7 +214,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-12",
+   "section": "EDU.315.12",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "tuesday"
@@ -224,7 +224,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-13",
+   "section": "EDU.315.13",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "wednesday"
@@ -234,7 +234,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-14",
+   "section": "EDU.315.14",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "wednesday"
@@ -244,7 +244,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-15",
+   "section": "EDU.315.15",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "wednesday"
@@ -254,7 +254,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-16",
+   "section": "EDU.315.16",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "wednesday"
@@ -264,7 +264,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-17",
+   "section": "EDU.315.17",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "wednesday"
@@ -274,7 +274,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-18",
+   "section": "EDU.315.18",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "wednesday"
@@ -284,7 +284,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-19",
+   "section": "EDU.315.19",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "thursday"
@@ -294,7 +294,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-20",
+   "section": "EDU.315.20",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "thursday"
@@ -304,7 +304,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-21",
+   "section": "EDU.315.21",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "thursday"
@@ -314,7 +314,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-22",
+   "section": "EDU.315.22",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "thursday"
@@ -324,7 +324,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-23",
+   "section": "EDU.315.23",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "thursday"
@@ -334,7 +334,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-24",
+   "section": "EDU.315.24",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "thursday"
@@ -344,7 +344,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-25",
+   "section": "EDU.315.25",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "friday"
@@ -354,7 +354,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-26",
+   "section": "EDU.315.26",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "friday"
@@ -364,7 +364,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-27",
+   "section": "EDU.315.27",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "friday"
@@ -374,7 +374,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-28",
+   "section": "EDU.315.28",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "friday"
@@ -384,7 +384,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-29",
+   "section": "EDU.315.29",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "friday"
@@ -394,7 +394,7 @@
    "room": ""
   },
   {
-   "section": "EDU.315-30",
+   "section": "EDU.315.30",
    "title": "Elem Ed Pre-Prac",
    "days": [
     "friday"
@@ -404,7 +404,7 @@
    "room": ""
   },
   {
-   "section": "EDU.316-01",
+   "section": "EDU.316.01",
    "title": "Classrooms as Communities",
    "days": [
     "tuesday",
@@ -415,7 +415,7 @@
    "room": "School of Education 030"
   },
   {
-   "section": "EDU.318-01",
+   "section": "EDU.318.01",
    "title": "Educational Reform & Policy",
    "days": [
     "monday"
@@ -425,7 +425,7 @@
    "room": "School of Education 059"
   },
   {
-   "section": "EDU.330-01",
+   "section": "EDU.330.01",
    "title": "Found of Equity and Diversity",
    "days": [
     "monday",
@@ -436,7 +436,7 @@
    "room": "School of Education 059"
   },
   {
-   "section": "EDU.332-01",
+   "section": "EDU.332.01",
    "title": "Respond to Diverse Learners",
    "days": [
     "tuesday"
@@ -446,7 +446,7 @@
    "room": "School of Education 059"
   },
   {
-   "section": "EDU.342-01",
+   "section": "EDU.342.01",
    "title": "Tchng Inquiry Science/Elem Sch",
    "days": [
     "tuesday",
@@ -457,7 +457,7 @@
    "room": "School of Education 009"
   },
   {
-   "section": "EDU.349-01",
+   "section": "EDU.349.01",
    "title": "Math in Elem Sch I",
    "days": [
     "tuesday",
@@ -468,7 +468,7 @@
    "room": "School of Education 009"
   },
   {
-   "section": "EDU.360-01",
+   "section": "EDU.360.01",
    "title": "Foundations of Spec Ed",
    "days": [
     "monday",
@@ -479,7 +479,7 @@
    "room": "School of Education 009"
   },
   {
-   "section": "EDU.361-01",
+   "section": "EDU.361.01",
    "title": "Inclus Prac Exc Lrnrs",
    "days": [
     "monday",
@@ -490,7 +490,7 @@
    "room": "School of Education 009"
   },
   {
-   "section": "EDU.370-01",
+   "section": "EDU.370.01",
    "title": "Soc Studies in Elem Schl",
    "days": [
     "thursday"
@@ -500,7 +500,7 @@
    "room": "School of Education 009"
   },
   {
-   "section": "EDU.374-01",
+   "section": "EDU.374.01",
    "title": "Sec Ed Pre Prac",
    "days": [
     "monday"
@@ -510,7 +510,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-02",
+   "section": "EDU.374.02",
    "title": "Sec Ed Pre Prac",
    "days": [
     "monday"
@@ -520,7 +520,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-03",
+   "section": "EDU.374.03",
    "title": "Sec Ed Pre Prac",
    "days": [
     "monday"
@@ -530,7 +530,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-04",
+   "section": "EDU.374.04",
    "title": "Sec Ed Pre Prac",
    "days": [
     "monday"
@@ -540,7 +540,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-05",
+   "section": "EDU.374.05",
    "title": "Sec Ed Pre Prac",
    "days": [
     "monday"
@@ -550,7 +550,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-06",
+   "section": "EDU.374.06",
    "title": "Sec Ed Pre Prac",
    "days": [
     "monday"
@@ -560,7 +560,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-07",
+   "section": "EDU.374.07",
    "title": "Sec Ed Pre Prac",
    "days": [
     "monday"
@@ -570,7 +570,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-08",
+   "section": "EDU.374.08",
    "title": "Sec Ed Pre Prac",
    "days": [
     "tuesday"
@@ -580,7 +580,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-09",
+   "section": "EDU.374.09",
    "title": "Sec Ed Pre Prac",
    "days": [
     "tuesday"
@@ -590,7 +590,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-10",
+   "section": "EDU.374.10",
    "title": "Sec Ed Pre Prac",
    "days": [
     "tuesday"
@@ -600,7 +600,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-11",
+   "section": "EDU.374.11",
    "title": "Sec Ed Pre Prac",
    "days": [
     "tuesday"
@@ -610,7 +610,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-12",
+   "section": "EDU.374.12",
    "title": "Sec Ed Pre Prac",
    "days": [
     "tuesday"
@@ -620,7 +620,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-13",
+   "section": "EDU.374.13",
    "title": "Sec Ed Pre Prac",
    "days": [
     "tuesday"
@@ -630,7 +630,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-14",
+   "section": "EDU.374.14",
    "title": "Sec Ed Pre Prac",
    "days": [
     "tuesday"
@@ -640,7 +640,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-15",
+   "section": "EDU.374.15",
    "title": "Sec Ed Pre Prac",
    "days": [
     "wednesday"
@@ -650,7 +650,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-16",
+   "section": "EDU.374.16",
    "title": "Sec Ed Pre Prac",
    "days": [
     "wednesday"
@@ -660,7 +660,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-17",
+   "section": "EDU.374.17",
    "title": "Sec Ed Pre Prac",
    "days": [
     "wednesday"
@@ -670,7 +670,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-18",
+   "section": "EDU.374.18",
    "title": "Sec Ed Pre Prac",
    "days": [
     "wednesday"
@@ -680,7 +680,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-19",
+   "section": "EDU.374.19",
    "title": "Sec Ed Pre Prac",
    "days": [
     "wednesday"
@@ -690,7 +690,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-20",
+   "section": "EDU.374.20",
    "title": "Sec Ed Pre Prac",
    "days": [
     "wednesday"
@@ -700,7 +700,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-21",
+   "section": "EDU.374.21",
    "title": "Sec Ed Pre Prac",
    "days": [
     "wednesday"
@@ -710,7 +710,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-22",
+   "section": "EDU.374.22",
    "title": "Sec Ed Pre Prac",
    "days": [
     "thursday"
@@ -720,7 +720,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-23",
+   "section": "EDU.374.23",
    "title": "Sec Ed Pre Prac",
    "days": [
     "thursday"
@@ -730,7 +730,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-24",
+   "section": "EDU.374.24",
    "title": "Sec Ed Pre Prac",
    "days": [
     "thursday"
@@ -740,7 +740,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-25",
+   "section": "EDU.374.25",
    "title": "Sec Ed Pre Prac",
    "days": [
     "thursday"
@@ -750,7 +750,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-26",
+   "section": "EDU.374.26",
    "title": "Sec Ed Pre Prac",
    "days": [
     "thursday"
@@ -760,7 +760,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-27",
+   "section": "EDU.374.27",
    "title": "Sec Ed Pre Prac",
    "days": [
     "thursday"
@@ -770,7 +770,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-28",
+   "section": "EDU.374.28",
    "title": "Sec Ed Pre Prac",
    "days": [
     "thursday"
@@ -780,7 +780,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-29",
+   "section": "EDU.374.29",
    "title": "Sec Ed Pre Prac",
    "days": [
     "friday"
@@ -790,7 +790,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-30",
+   "section": "EDU.374.30",
    "title": "Sec Ed Pre Prac",
    "days": [
     "friday"
@@ -800,7 +800,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-31",
+   "section": "EDU.374.31",
    "title": "Sec Ed Pre Prac",
    "days": [
     "friday"
@@ -810,7 +810,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-32",
+   "section": "EDU.374.32",
    "title": "Sec Ed Pre Prac",
    "days": [
     "friday"
@@ -820,7 +820,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-33",
+   "section": "EDU.374.33",
    "title": "Sec Ed Pre Prac",
    "days": [
     "friday"
@@ -830,7 +830,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-34",
+   "section": "EDU.374.34",
    "title": "Sec Ed Pre Prac",
    "days": [
     "friday"
@@ -840,7 +840,7 @@
    "room": ""
   },
   {
-   "section": "EDU.374-35",
+   "section": "EDU.374.35",
    "title": "Sec Ed Pre Prac",
    "days": [
     "friday"
@@ -850,7 +850,7 @@
    "room": ""
   },
   {
-   "section": "EDU.382-31",
+   "section": "EDU.382.31",
    "title": "Mid Schl Curr & School Org",
    "days": [
     "monday"
@@ -860,7 +860,7 @@
    "room": "School of Education 030"
   },
   {
-   "section": "EDU.383-31",
+   "section": "EDU.383.31",
    "title": "App Mid Schl Inst & Assess",
    "days": [
     "wednesday"
@@ -870,7 +870,7 @@
    "room": "School of Education 030"
   },
   {
-   "section": "EDU.396-01",
+   "section": "EDU.396.01",
    "title": "Socl Sci Thinking in Context",
    "days": [
     "wednesday"
@@ -880,7 +880,7 @@
    "room": "School of Education 059"
   },
   {
-   "section": "EDU.542-31",
+   "section": "EDU.542.31",
    "title": "Mid Schl Curr & School Org",
    "days": [
     "monday"
@@ -890,7 +890,7 @@
    "room": "School of Education 030"
   },
   {
-   "section": "EDU.543-31",
+   "section": "EDU.543.31",
    "title": "Appl Mid Schl Inst & Assess",
    "days": [
     "wednesday"
@@ -900,7 +900,7 @@
    "room": "School of Education 030"
   },
   {
-   "section": "EDU.652-01",
+   "section": "EDU.652.01",
    "title": "Special Education Capstsone",
    "days": [
     "monday"

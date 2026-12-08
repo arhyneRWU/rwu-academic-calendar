@@ -3,11 +3,11 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "CULST",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-08",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
-   "section": "CULST.100-01",
+   "section": "CULST.100.01",
    "title": "Approaches to Soc & Cul",
    "days": [
     "tuesday",
@@ -15,10 +15,10 @@
    ],
    "start": "14:00",
    "end": "15:20",
-   "room": ""
+   "room": "Humanities Building 217"
   },
   {
-   "section": "CULST.370-01",
+   "section": "CULST.370.01",
    "title": "Warrior Women",
    "days": [
     "tuesday",
@@ -26,10 +26,10 @@
    ],
    "start": "15:30",
    "end": "16:50",
-   "room": ""
+   "room": "Humanities Building 217"
   },
   {
-   "section": "CULST.370-02",
+   "section": "CULST.370.02",
    "title": "Black Media Matters",
    "days": [
     "monday",
@@ -40,7 +40,7 @@
    "room": ""
   },
   {
-   "section": "CULST.372-01",
+   "section": "CULST.372.01",
    "title": "French Cinema",
    "days": [
     "tuesday"

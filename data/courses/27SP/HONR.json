@@ -3,11 +3,11 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "HONR",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-08",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
-   "section": "HONR.120-01",
+   "section": "HONR.120.01",
    "title": "Honr:Poetry,Phil, & Hum Survl",
    "days": [
     "monday",
@@ -19,7 +19,7 @@
    "room": "Stonewall 103"
   },
   {
-   "section": "HONR.120-02",
+   "section": "HONR.120.02",
    "title": "Honrs: Creating Coding",
    "days": [
     "monday",
@@ -31,7 +31,7 @@
    "room": "School of Engineering 122"
   },
   {
-   "section": "HONR.150D-01",
+   "section": "HONR.150D.01",
    "title": "Honr:Race/Class/Gender & CJS",
    "days": [
     "tuesday",
@@ -39,10 +39,10 @@
    ],
    "start": "11:00",
    "end": "12:20",
-   "room": "Stonewall 103"
+   "room": "Marine & Natural Sciences Bldg 212"
   },
   {
-   "section": "HONR.300-01",
+   "section": "HONR.300.01",
    "title": "Multisystm Resilience in Fmly",
    "days": [
     "wednesday"
@@ -52,7 +52,7 @@
    "room": "Stonewall 103"
   },
   {
-   "section": "HONR.300-02",
+   "section": "HONR.300.02",
    "title": "Honr:Hum Rights Advocacy Sem",
    "days": [
     "thursday"
