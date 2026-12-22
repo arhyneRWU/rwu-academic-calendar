@@ -3,7 +3,7 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "FILM",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
@@ -16,17 +16,6 @@
    "start": "12:30",
    "end": "13:50",
    "room": "Humanities Building 104"
-  },
-  {
-   "section": "FILM.351-01",
-   "title": "Fantstic Bodies:Monster Genre",
-   "days": [
-    "monday",
-    "thursday"
-   ],
-   "start": "15:30",
-   "end": "16:50",
-   "room": ""
   },
   {
    "section": "FILM.353-01",

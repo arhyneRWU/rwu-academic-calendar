@@ -3,7 +3,7 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "CHEM",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
@@ -347,50 +347,6 @@
    ],
    "start": "14:00",
    "end": "16:50",
-   "room": ""
-  },
-  {
-   "section": "CHEM.421L-51",
-   "title": "Adv Chemistry Lab I",
-   "days": [
-    "thursday"
-   ],
-   "start": "08:00",
-   "end": "10:50",
-   "room": "Marine & Natural Sciences Bldg 202"
-  },
-  {
-   "section": "CHEM.423L-51",
-   "title": "Adv Biochemistry Lab",
-   "days": [
-    "monday"
-   ],
-   "start": "14:00",
-   "end": "17:00",
-   "room": ""
-  },
-  {
-   "section": "CHEM.432-01",
-   "title": "Adv Organic Chemistry",
-   "days": [
-    "monday",
-    "wednesday",
-    "friday"
-   ],
-   "start": "12:00",
-   "end": "12:50",
-   "room": ""
-  },
-  {
-   "section": "CHEM.435-01",
-   "title": "Adv Biochemistry",
-   "days": [
-    "monday",
-    "wednesday",
-    "friday"
-   ],
-   "start": "13:00",
-   "end": "13:50",
    "room": ""
   }
  ]

@@ -3,7 +3,7 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "DANCE",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
@@ -26,17 +26,6 @@
    ],
    "start": "12:30",
    "end": "13:50",
-   "room": "Performing Arts Cntr STDA"
-  },
-  {
-   "section": "DANCE.201-01",
-   "title": "Elem Cont/Mod TechII",
-   "days": [
-    "tuesday",
-    "thursday"
-   ],
-   "start": "09:30",
-   "end": "10:50",
    "room": "Performing Arts Cntr STDA"
   },
   {
@@ -83,6 +72,17 @@
    ],
    "start": "15:30",
    "end": "17:20",
+   "room": "Performing Arts Cntr STDA"
+  },
+  {
+   "section": "DANCE.279-01",
+   "title": "SpTp:Ballet III",
+   "days": [
+    "tuesday",
+    "thursday"
+   ],
+   "start": "11:00",
+   "end": "12:20",
    "room": "Performing Arts Cntr STDA"
   },
   {
@@ -275,17 +275,6 @@
    ],
    "start": "15:30",
    "end": "17:20",
-   "room": "Performing Arts Cntr STDA"
-  },
-  {
-   "section": "DANCE.425-01",
-   "title": "Kinesiology for Dancers",
-   "days": [
-    "monday",
-    "wednesday"
-   ],
-   "start": "10:00",
-   "end": "11:20",
    "room": "Performing Arts Cntr STDA"
   }
  ]

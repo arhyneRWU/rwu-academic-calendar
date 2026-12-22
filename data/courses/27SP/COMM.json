@@ -3,7 +3,7 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "COMM",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
@@ -103,7 +103,7 @@
    ],
    "start": "17:00",
    "end": "19:50",
-   "room": ""
+   "room": "Gabelli School of Business G13"
   },
   {
    "section": "COMM.210-05",
@@ -195,7 +195,7 @@
    ],
    "start": "14:00",
    "end": "15:20",
-   "room": ""
+   "room": "Gabelli School of Business 301"
   },
   {
    "section": "COMM.375-01",
@@ -217,7 +217,7 @@
    ],
    "start": "11:00",
    "end": "12:20",
-   "room": ""
+   "room": "Humanities Building 217"
   },
   {
    "section": "COMM.395-01",

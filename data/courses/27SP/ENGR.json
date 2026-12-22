@@ -3,7 +3,7 @@
  "source": "https://collselfsrvprod.rwu.edu/Student/Courses",
  "term": "27/SP",
  "subject": "ENGR",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-22",
  "note": "Meeting patterns only. Instructor names, seat counts and enrolment are deliberately not collected.",
  "sections": [
   {
@@ -104,8 +104,8 @@
    "days": [
     "monday"
    ],
-   "start": "14:00",
-   "end": "16:50",
+   "start": "13:00",
+   "end": "15:50",
    "room": "SECCM Labs 300"
   },
   {
@@ -177,16 +177,6 @@
    "title": "Fluid Mechanics Lab",
    "days": [
     "wednesday"
-   ],
-   "start": "14:00",
-   "end": "16:50",
-   "room": "SECCM Labs 200"
-  },
-  {
-   "section": "ENGR.305L-53",
-   "title": "Fluid Mechanics Lab",
-   "days": [
-    "thursday"
    ],
    "start": "14:00",
    "end": "16:50",
